@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Hub - Calendario</title>
+    <link rel="stylesheet" href="../css/instructor.css">
+    <script src="../js/instructor.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <div class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <button class="menu-toggle" id="menuToggle">
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </button>
+            </div>
+
+            <div class="sidebar-content">
+                <div class="sidebar-buttons">
+                    <button class="sidebar-btn">
+                        <span class="btn-text">Gestión de Usuarios</span>
+                    </button>
+                    <a href="documentacion.html">
+                        <button class="sidebar-btn">
+                            <span class="btn-text">Gestión de Proyectos</span>
+                        </button>
+                    </a>
+                    <button class="sidebar-btn">
+                        <span class="btn-text">Gestión de Solicitudes</span>
+                    </button>
+                    <button class="sidebar-btn">
+                        <span class="btn-text">Entregables y Avances</span>
+                    </button>
+                    <button class="sidebar-btn">
+                        <span class="btn-text">Evaluación y Retroalimentación</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="sidebar-footer">
+                <div class="logo-container" id="xd">
+                    <div><img src="../Images/logo.png" alt="logo" id="logopng"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="welcome-header">
+                <h1 class="welcome-text"><a id="Bienvenido">Bienvenido instructor   </a><strong> David</strong></h1>
+            </div>
+
+            <div id="contDatosInst">
+                <div id="columnaDos">
+                    <h2>INSTRUCTOR</h2>
+                    <a>Juan David Restrepo</a>
+                    <h3>Area Designada de Trimestre</h3>
+                    <p>Front End</p>
+                    <h3>Proyectos Asignados</h3>
+                    <a>3 Proyectos Activos</a>
+                    <h3>Director de Ficha</h3>
+                    <p>Ficha 2994282 </p>
+                </div>
+                <div id="columnaTres">
+                    <img src="../Images/persona.png" alt="Imagen del Instructor" width="220px" height=auto>
+                </div>
+            </div>
+            <div id="calendar-Section">
+                <div class="calendar-container">
+                    <div class="calendar-header">
+                        <h2 class="calendar-title">CALENDARIO</h2>
+                        <button class="new-event-btn">Nuevo evento</button>
+                    </div>
+
+                    <div class="calendar-nav">
+                        <button class="nav-btn" id="prevMonth">←</button>
+                        <span class="month-year" id="monthYear"></span>
+                        <button class="nav-btn" id="nextMonth">→</button>
+                    </div>
+
+                    <div class="calendar-grid" id="calendarGrid">
+                        <div class="calendar-day-header">Lun</div>
+                        <div class="calendar-day-header">Mar</div>
+                        <div class="calendar-day-header">Mié</div>
+                        <div class="calendar-day-header">Jue</div>
+                        <div class="calendar-day-header">Vie</div>
+                        <div class="calendar-day-header">Sáb</div>
+                        <div class="calendar-day-header">Dom</div>
+                    </div>
+                </div>
+                <div class="event-list" id="eventList">
+                    <h3 style="color: #7dd321; margin-bottom: 15px;">Próximos eventos</h3>
+                    <div class="event-item">
+                        <span class="event-date">Jul 3</span>
+                        <span class="event-title">Vencimiento - Project Hub</span>
+                    </div>
+                    <div class="event-item">
+                        <span class="event-date">Jul 4</span>
+                        <span class="event-title">Vencimiento - Revisión documentos</span>
+                    </div>
+                    <div class="event-item">
+                        <span class="event-date">Jul 5</span>
+                        <span class="event-title">Vencimiento - Entrega final</span>
+                    </div>
+                    <div class="event-item">
+                        <span class="event-date">Jul 9</span>
+                        <span class="event-title">Vencimiento - Interfaces</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+
+</html>
